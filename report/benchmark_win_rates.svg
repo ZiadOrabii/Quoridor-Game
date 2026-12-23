@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="370" viewBox="0 0 760 370">
+<rect width="100%" height="100%" fill="#f7f1e4"/>
+<text x="24" y="32" font-family="Arial" font-size="20" fill="#222b36">AI matchup win rates</text>
+<text x="24" y="77" font-family="Arial" font-size="13" fill="#222b36">easy vs medium</text>
+<rect x="185" y="61" width="480" height="22" rx="5" fill="#ded6c5"/>
+<rect x="185" y="61" width="0.0" height="22" rx="5" fill="#307773"/>
+<text x="680" y="77" font-family="Arial" font-size="13" fill="#222b36">0.0%</text>
+<text x="24" y="135" font-family="Arial" font-size="13" fill="#222b36">easy vs hard</text>
+<rect x="185" y="119" width="480" height="22" rx="5" fill="#ded6c5"/>
+<rect x="185" y="119" width="0.0" height="22" rx="5" fill="#307773"/>
+<text x="680" y="135" font-family="Arial" font-size="13" fill="#222b36">0.0%</text>
+<text x="24" y="193" font-family="Arial" font-size="13" fill="#222b36">medium vs hard</text>
+<rect x="185" y="177" width="480" height="22" rx="5" fill="#ded6c5"/>
+<rect x="185" y="177" width="0.0" height="22" rx="5" fill="#307773"/>
+<text x="680" y="193" font-family="Arial" font-size="13" fill="#222b36">0.0%</text>
+<text x="24" y="251" font-family="Arial" font-size="13" fill="#222b36">hard vs random</text>
+<rect x="185" y="235" width="480" height="22" rx="5" fill="#ded6c5"/>
+<rect x="185" y="235" width="480.0" height="22" rx="5" fill="#307773"/>
+<text x="680" y="251" font-family="Arial" font-size="13" fill="#222b36">100.0%</text>
+<text x="24" y="309" font-family="Arial" font-size="13" fill="#222b36">hard vs greedy</text>
+<rect x="185" y="293" width="480" height="22" rx="5" fill="#ded6c5"/>
+<rect x="185" y="293" width="480.0" height="22" rx="5" fill="#307773"/>
+<text x="680" y="309" font-family="Arial" font-size="13" fill="#222b36">100.0%</text>
+</svg>

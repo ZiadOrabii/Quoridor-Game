@@ -1,0 +1,6 @@
+pair,games,policy_a,policy_b,wins_a,wins_b,draws,win_rate_a,hard_moves,hard_avg_depth,hard_avg_seconds
+easy-medium,50,easy,medium,0,50,0,0.0,0,,
+easy-hard,50,easy,hard,0,50,0,0.0,466,4.854077253218884,1.9501112203861066
+medium-hard,50,medium,hard,0,48,2,0.0,1337,6.18922961854899,1.9182428884813094
+hard-random,50,hard,random,50,0,0,1.0,432,4.75,1.9501124740740192
+hard-greedy,50,hard,greedy,50,0,0,1.0,401,8.800498753117207,1.7599754341652425
