@@ -1,8 +1,8 @@
-# [PROJECT_NAME]
+# [Quoridor CSE472s]
 
 ## Game Description
 
-[PROJECT_NAME] is a two-player strategy board game inspired by Quoridor, built with Python and Pygame. Players race their pawns to the opposite side of a 9 x 9 board while placing walls to block their opponent's path.
+A two-player strategy board game inspired by Quoridor, built with Python and Pygame. Players race their pawns to the opposite side of a 9 x 9 board while placing walls to block their opponent's path.
 
 The game supports:
 
@@ -82,4 +82,4 @@ Gamepad controls are not currently supported.
 
 ## Demo Video
 
-[Watch the [PROJECT_NAME] demo video]([DEMO_VIDEO_URL])
+[Watch the [Quoridor] demo video]([(https://drive.google.com/drive/folders/1OzhGOTAu7MfK7y7DCWEjLg2Ld_-FmFyB)])
