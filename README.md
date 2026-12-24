@@ -82,4 +82,4 @@ Gamepad controls are not currently supported.
 
 ## Demo Video
 
-[Watch the [Quoridor] demo video]([(https://drive.google.com/drive/folders/1OzhGOTAu7MfK7y7DCWEjLg2Ld_-FmFyB)])
+[Watch the [Quoridor] demo video]([https://drive.google.com/drive/folders/1OzhGOTAu7MfK7y7DCWEjLg2Ld_-FmFyB])
