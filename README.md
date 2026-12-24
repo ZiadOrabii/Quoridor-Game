@@ -1,4 +1,4 @@
-# [Quoridor CSE472s]
+# Quoridor CSE472s
 
 ## Game Description
 
@@ -29,8 +29,8 @@ The game supports:
 ### 1. Clone the repository
 
 ```bash
-git clone [REPOSITORY_URL]
-cd [REPOSITORY_DIRECTORY]
+git clone https://github.com/ZiadOrabii/Quoridor-Game.git
+cd Quoridor-Game
 ```
 
 ### 2. Create and activate a virtual environment
@@ -63,6 +63,18 @@ python -m pip install -r exe/requirements.txt
 python src/main.py
 ```
 
+### Standalone Windows Executable
+
+To play on Windows without installing Python, double-click `exe/Quoridor.exe`.
+
+## Running Tests
+
+From the project root, run the unit and integration test suite:
+
+```bash
+python -m unittest discover -s tests -t . -v
+```
+
 ## Controls
 
 | Input | Action |
@@ -82,4 +94,4 @@ Gamepad controls are not currently supported.
 
 ## Demo Video
 
-[Watch the [Quoridor] demo video]([https://drive.google.com/drive/folders/1OzhGOTAu7MfK7y7DCWEjLg2Ld_-FmFyB])
+[Watch the Quoridor demo video](https://drive.google.com/drive/folders/1OzhGOTAu7MfK7y7DCWEjLg2Ld_-FmFyB)
